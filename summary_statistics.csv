@@ -1,0 +1,5 @@
+Metric,Si_mean,Si_SD,C_mean,C_SD,t_stat,p_value,Improvement_%
+Thermal Resilience (C),354.5,11.77,127.84,3.66,100.756,2.86e-44,177.3
+Parallel Processing (TFLOPS),29.78,2.68,18.49,0.97,21.677,1.92e-22,61.0
+Energy Consumption (W/TFLOP),27.85,2.47,44.17,2.84,-23.749,3.21e-31,-37.0
+Adaptability (Success Rate),0.93,0.04,0.72,0.04,21.332,3.95e-29,29.3
